@@ -1,0 +1,3 @@
+# NEBULA Blockchain uses only Python standard library.
+# coincurve is optional (1000x faster ECDSA) - safe to include, falls back if it fails to build.
+coincurve
